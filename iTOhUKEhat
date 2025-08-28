@@ -1,0 +1,12 @@
+```python
+import random
+
+def generate_random_code():
+    nums = [random.randint(1, 100) for _ in range(10)]
+    total = sum(nums)
+
+    print("Generated random numbers:", nums)
+    print("Sum of the random numbers:", total)
+
+generate_random_code()
+```
